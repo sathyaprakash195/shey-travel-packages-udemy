@@ -1,0 +1,34 @@
+Course promo content for "Next.js 15, Supabase : Travel & Tourism Packages Booking App"
+
+Intro & Welcome greeting:
+Welcome to the course on building a Travel & Tourism Packages Booking App using Next.js 15 and Supabase! In this course, 
+we will guide you through the process of creating a fully functional web application that allows users to browse, book, and
+manage travel packages seamlessly.
+
+Techstack Used:
+Next.js 15 : For frontend and backend logic
+Supabase : For database management and storage
+Tailwind CSS : For styling the application
+Shadcn UI : For building user interfaces
+Zustand : For state management
+TinyMCE : For rich text editing (Package iternary)
+
+
+Course curriculum:
+-Introduction to Next.js 15 and Supabase
+-Setting up the development environment
+-Multirole (User and Admin) authentication without any third-party services
+-Admin can create, update, and delete travel packages
+-Flexible package form with rich text editor for itinerary , media upload, and more
+-User can browse and book travel packages using stripe payment gateway
+-One user can book multiple packages
+-One user can book for multiple people at once
+-Realtime package availability check
+-User can view their bookings and manage them
+-User can view his complete overview of bookings in dashboard page
+-User profile page with ability to update profile
+-Admin can bookings of all users and manage them
+-Admin dashboard with statistics and insights
+-Responsive design using Tailwind CSS
+-Using Shadcn UI for building user interfaces
+-Deployment of the application on Vercel
